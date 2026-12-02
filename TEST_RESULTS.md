@@ -2,7 +2,7 @@
 
 ## Setup
 
-The commercial Arduino UNO scanner remained on the same base while a flat cardboard target was placed in front of it at tape references of 20, 40 and 60 cm. The Windows application received serial data at 9600 baud and exported cumulative CSVs during the session. Tests were recorded on December 2, 2026.
+The commercial Arduino UNO scanner remained on the same base while a water bottle was placed in front of it at tape references of 20, 40 and 60 cm. The Windows application received serial data at 9600 baud and exported cumulative CSVs during the session. Tests were recorded on December 2, 2026.
 
 ## Reproduce the table
 
@@ -21,7 +21,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\analysis\Measure-Dista
 ### Selection method
 
 1. The published captures preserve the original serial export rows within the three non-overlapping windows listed in [the trial manifest](evidence/trials/trials.csv). The windows were chosen retrospectively from sustained changes in the central echoes.
-2. The analysis selects readings marked `in_display` in the 75–118 degree sector. It uses 18–28 cm, 32–48 cm and 52–70 cm as distance gates for the three trials, respectively. The gates identify likely returns from the paper target among background objects.
+2. The analysis selects readings marked `in_display` in the 75–118 degree sector. It uses 18–28 cm, 32–48 cm and 52–70 cm as distance gates for the three trials, respectively. The gates identify likely returns from the water bottle among background objects.
 3. A sweep changes when the sequence of reported servo angles reverses. The table counts sweeps containing at least one selected echo. The median error is the selected median minus the tape reference.
 
 ### Interpretation

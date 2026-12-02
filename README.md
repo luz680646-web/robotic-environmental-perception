@@ -10,7 +10,7 @@ A C# desktop application that reads a commercial Arduino UNO ultrasonic scanner 
 
 ## Hardware validation
 
-I moved a flat cardboard target to three tape-measured distances from the sensor. I selected trial windows retrospectively and kept echoes within the 75–118° sector and a distance gate for each target placement. The medians describe those selected echoes on this bench. Adjacent readings within a sweep are correlated. [Test method and limitations](TEST_RESULTS.md)
+I moved a water bottle to three tape-measured distances from the sensor. I selected trial windows retrospectively and kept echoes within the 75–118° sector and a distance gate for each target placement. The medians describe those selected echoes on this bench. Adjacent readings within a sweep are correlated. [Test method and limitations](TEST_RESULTS.md)
 
 ![Reconstructed polar scans of the 20, 40 and 60 cm trials, with median readings of 23, 43 and 60 cm](evidence/trial-scan-comparison.png)
 
@@ -50,6 +50,6 @@ flowchart LR
 
 ## Contributions and firmware attribution
 
-- **Bench work.** I connected the scanner to the Windows host, positioned the cardboard target against tape references, and recorded the hardware runs linked above.
+- **Bench work.** I connected the scanner to the Windows host, positioned the water bottle against tape references, and recorded the hardware runs linked above.
 - **Host software.** I used AI assistance to develop the [C# receiver and display](Radar.cs) and prepare the project documentation. The host decodes the serial stream, projects echoes into 2D and exports measurements. The analysis script computes the trial summaries from those exports.
 - **Commercial kit.** The supplier provided the UNO-based hardware, CH340 USB interface, servo, ultrasonic sensor and preloaded firmware. That firmware controls the sweep and reports the commanded servo angle and measured distance. The repository distributes the host application and bench evidence. Vendor firmware and kit materials remain with the supplier.
