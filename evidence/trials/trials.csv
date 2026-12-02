@@ -1,0 +1,4 @@
+reference_cm,capture_file,from_utc,through_utc,angle_min_deg,angle_max_deg,match_min_cm,match_max_cm
+20,trial-20cm.csv,2026-12-02T06:24:33Z,2026-12-02T06:27:07.999Z,75,118,18,28
+40,trial-40cm.csv,2026-12-02T06:53:16Z,2026-12-02T06:56:09.999Z,75,118,32,48
+60,trial-60cm.csv,2026-12-02T06:59:48Z,2026-12-02T07:03:42.999Z,75,118,52,70
