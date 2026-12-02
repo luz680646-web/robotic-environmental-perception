@@ -10,6 +10,10 @@ A C# desktop application that reads a commercial Arduino UNO ultrasonic scanner 
 
 I moved a flat cardboard target to three tape-measured distances from the sensor. The table reports repeated echoes in the target sector, using the recorded trial windows and filters in [Test Results](TEST_RESULTS.md).
 
+![Reconstructed polar scans of the 20, 40 and 60 cm trials, with median readings of 23, 43 and 60 cm](evidence/trial-scan-comparison.png)
+
+*Each panel plots selected echoes from the recorded CSVs on the same 0–80 cm scale. The dashed arc marks the tape reference.*
+
 | Tape reference | Sweeps with matching echoes | Selected echoes | Measured range | Median | Median error |
 | ---: | ---: | ---: | ---: | ---: | ---: |
 | 20 cm | 6 | 83 | 22–27 cm | 23 cm | +3 cm |
